@@ -1,0 +1,174 @@
+.services-container {
+  background-color: rgb(15, 14, 20);
+  padding: 40px 60px;
+  font-family: "Montserrat", sans-serif;
+  padding-bottom: 150px;
+}
+
+.service-card {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background-color: rgb(24, 23, 30);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 14px;
+  overflow: visible;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(188, 3, 20, 0.4);
+}
+
+/* ---------- Media (image + overlapping circle) ---------- */
+
+.card-media {
+  position: relative;
+  width: 100%;
+}
+
+.card-media-inner {
+  width: 100%;
+  height: 140px;
+  border-radius: 14px 14px 0 0;
+  overflow: hidden;
+  background-color: rgb(20, 19, 25);
+}
+
+.card-media-inner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.card:hover .card-media-inner img {
+  transform: scale(1.06);
+}
+
+.card-badge {
+  position: absolute;
+  left: 20px;
+  bottom: -20px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: #bc0314;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 4px solid rgb(24, 23, 30);
+  box-shadow: 0 6px 16px rgba(188, 3, 20, 0.35);
+  transition: transform 0.3s ease;
+  z-index: 2;
+}
+
+.card:hover .card-badge {
+  transform: scale(1.08) rotate(-6deg);
+}
+
+/* ---------- Body ---------- */
+
+.card-body {
+  padding: 40px 24px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card-body h3 {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: 0.2px;
+}
+
+.card-body p {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 13.5px;
+  font-weight: 400;
+  line-height: 1.55;
+  margin: 0;
+}
+
+.card-rule {
+  display: block;
+  width: 32px;
+  height: 3px;
+  border-radius: 2px;
+  background-color: #bc0314;
+  margin-top: 6px;
+  transition: width 0.3s ease;
+}
+
+.card:hover .card-rule {
+  width: 48px;
+}
+
+/* ---------- Section heading ---------- */
+
+.services-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 48px;
+}
+
+.services-heading h2 {
+  color: #ffffff;
+  font-size: 32px;
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: 0.3px;
+}
+
+.heading-underline {
+  display: block;
+  width: 56px;
+  height: 3px;
+  border-radius: 2px;
+  background-color: #bc0314;
+  margin-top: 14px;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 1280px) {
+  .services-container {
+    padding: 64px 40px;
+  }
+
+  .service-card {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .service-card {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    row-gap: 40px;
+  }
+}
+
+@media (max-width: 640px) {
+  .services-container {
+    padding: 48px 24px;
+  }
+
+  .service-card {
+    grid-template-columns: 1fr;
+    row-gap: 40px;
+  }
+}

@@ -1,0 +1,174 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.landing-hero-container {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-direction: column;
+  height: 50vh;
+  background-image: url(/landing/landing-hero2.png);
+  background-repeat: no-repeat;
+  background-position: left center;
+  background-size: cover;
+  color: white;
+}
+
+.landing-title{
+    text-transform: uppercase;
+}
+
+.landing-title{
+    padding: 60px 0px 0px 60px;
+}
+
+.vin-container{
+    padding: 60px 0px 0px 60px;
+}
+
+.red-title{
+    color: #BC0314;
+}
+
+.landing-description{
+    margin-top: 15px;
+}
+
+
+.vin-container input,
+.vin-container button {
+  height: 46px;
+  line-height: 1;
+}
+
+.vin-container input {
+  padding: 0 18px;
+  background: rgba(255, 255, 255, 0.15);
+  border: 1.5px solid rgba(255, 255, 255, 0.8);
+  border-right: none;
+  border-radius: 8px 0 0 8px;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 14px;
+  outline: none;
+  width: 220px;
+}
+
+.vin-container input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.vin-container button {
+  padding: 0 22px;
+  background: #BC0314;
+  color: #ffffff;
+  border: none;
+  border-radius: 0 8px 8px 0;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: filter 0.2s ease;
+}
+
+.vin-container button:hover {
+  filter: brightness(1.15);
+}
+
+
+@media (max-width: 1024px) {
+  .landing-hero-container {
+    height: 45vh;
+  }
+
+  .landing-title {
+    padding: 40px 0 0 40px;
+  }
+
+  .vin-container {
+    padding: 40px 0 0 40px;
+  }
+
+  .landing-title h1 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .landing-hero-container {
+    height: 55vh;
+    background-position: center center;
+  }
+
+  .landing-title {
+    padding: 32px 0 0 24px;
+  }
+
+  .vin-container {
+    padding: 28px 0 0 24px;
+  }
+
+  .landing-title h1 {
+    font-size: 1.6rem;
+  }
+
+  .landing-description {
+    font-size: 13px;
+  }
+
+  .vin-container input {
+    width: 170px;
+    font-size: 13px;
+  }
+
+  .vin-container button {
+    font-size: 13px;
+    padding: 0 16px;
+  }
+}
+
+
+
+@media (max-width: 480px) {
+  .landing-hero-container {
+    height: 60vh;
+    background-position: 70% center;
+    align-items: center;
+  }
+
+  .landing-title {
+    padding: 24px 0 0 0;
+    text-align: left;
+    width: 90%;
+  }
+
+  .landing-title h1 {
+    font-size: 2.2rem;
+  }
+
+  .landing-description {
+    font-size: 13px;
+    margin-top: 10px;
+  }
+
+  .vin-container {
+    padding: 24px 0 0 0;
+    justify-content: center;
+    width: 90%;
+  }
+
+  .vin-container input {
+    flex: 1;
+    font-size: 13px;
+    padding: 0 12px;
+  }
+
+  .vin-container button {
+    font-size: 13px;
+    padding: 0 16px;
+  }
+  .landing-hero-container {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(/landing/landing-hero2.png);
+  }
+}
